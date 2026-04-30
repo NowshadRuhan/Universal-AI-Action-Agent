@@ -5,3 +5,8 @@ This project implements a fully autonomous AI Agent workflow in n8n that transfo
 
 ## AI Agent. 
 ![aiagent](https://github.com/NowshadRuhan/Universal-AI-Action-Agent/blob/main/email-ai-agent.png?raw=true) 
+
+
+## AI Agent: workflow video: Watch the video 
+
+https://www.youtube.com/embed/WT2Rl-X_QvY
